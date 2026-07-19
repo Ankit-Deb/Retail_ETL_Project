@@ -1,0 +1,29 @@
+project:
+  name: Retail_ETL_Project
+
+paths:
+  raw: data/raw
+  bronze: data/bronze
+  silver: data/silver
+  gold: data/gold
+
+datasets:
+  customers:
+    input: olist_customers_dataset.csv
+
+  orders:
+    input: olist_orders_dataset.csv
+
+  order_items:
+    input: olist_order_items_dataset.csv
+
+  products:
+    input: olist_products_dataset.csv
+
+  sellers:
+    input: olist_sellers_dataset.csv
+
+spark:
+  app_name: Retail_ETL_Project
+  master: local[*]
+  log_level: WARN
